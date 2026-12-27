@@ -614,6 +614,114 @@ address p {
 }
 
 
+/* ---------- 11b. COMMUNITY ----------
+   Same cream colour as the family section, so the two read as one
+   "heart of the business" area at the bottom of the page.
+   The 1rem gap between the two cream blocks is on purpose, so they
+   look like two separate cards instead of one big block. */
+.community {
+  background: var(--cream);
+  color: var(--black);
+  border-radius: var(--radius);
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.community .section-title {
+  color: var(--green-dark);
+}
+
+.community .section-intro {
+  color: #444;   /* the usual grey is too light on a cream background */
+}
+
+/* Same auto-fitting grid trick as the menu cards */
+.community-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);  /* two columns: the 4 smaller cards make a neat 2x2 */
+  gap: 1.25rem;
+}
+
+.community-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  border-top: 6px solid var(--green);   /* a coloured stripe along the top */
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+}
+
+/* If a photo is added to a card, stretch it edge to edge at the top.
+   Negative margins cancel out the card's padding.
+   The ">" means "a direct child": only an <img> sitting right inside the
+   card, not the ones inside .community-photos (those have their own rule). */
+.community-card > img {
+  width: calc(100% + 3rem);
+  max-width: none;
+  margin: -1.5rem -1.5rem 1rem;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+
+/* "Focus" helpers: object-position picks which part of a photo stays
+   in view when object-fit: cover crops it. */
+.focus-top {
+  object-position: center 25%;
+}
+
+.focus-bottom {
+  object-position: center 85%;
+}
+
+/* The featured card stretches across every column of the grid.
+   grid-column: 1 / -1 means "from the first column line to the last". */
+.community-card.featured {
+  grid-column: 1 / -1;
+}
+
+/* Two photos side by side, edge to edge across the top of the card */
+.community-photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  margin: -1.5rem -1.5rem 1rem;
+}
+
+.community-photos img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+/* The volunteer thank-you line, in italics.
+   Why ".community-card .community-thanks" and not just ".community-thanks"?
+   The rule ".community-card p { margin: 0; }" would otherwise win.
+   Two classes are more "specific" than one class + one tag, so this wins.
+   That's called SPECIFICITY, and it decides which rule applies when two clash. */
+.community-card .community-thanks {
+  margin-top: 0.6rem;
+  font-style: italic;
+  color: #555;
+}
+
+.community-icon {
+  display: block;
+  font-size: 2.4rem;
+  line-height: 1;
+}
+
+.community-card h3 {
+  margin: 0.5rem 0 0.4rem;
+  font-size: 1.5rem;
+  color: var(--green-dark);
+}
+
+.community-card p {
+  margin: 0;
+}
+
+
 /* ---------- 12. FOOTER ---------- */
 .site-footer {
   text-align: center;
@@ -759,6 +867,16 @@ address p {
     padding: 0.5rem 0.6rem;
   }
 
+  /* One card per row on phones */
+  .community-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Food drive photos: a bit taller on phones so both still read well */
+  .community-photos img {
+    aspect-ratio: 1 / 1;
+  }
+
   /* On phones the cards are already half the screen wide, so grow a bit less */
   .card.enlarged {
     transform: scale(1.12);
@@ -780,7 +898,8 @@ address p {
   }
 
   .secret,
-  .family {
+  .family,
+  .community {
     border-radius: 0;
   }
 

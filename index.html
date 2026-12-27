@@ -65,6 +65,7 @@
         <li><a href="#hours">Hours</a></li>
         <li><a href="#gallery">Photos</a></li>
         <li><a href="#family">Our Family</a></li>
+        <li><a href="#community">Community</a></li>
         <li><a href="#contact">Find Us</a></li>
       </ul>
     </nav>
@@ -148,16 +149,10 @@
               <span class="price">$8.00</span>
             </figcaption>
           </figure>
-          <figure class="card">
-            <img src="images/hamburger.jpg" alt="Hamburger with lettuce, tomato and sauce on a toasted bun" loading="lazy">
-            <figcaption>
-              <span class="item">Hamburger</span>
-              <span class="price">$6.00</span>
-            </figcaption>
-          </figure>
         </div>
 
         <ul class="price-list">
+          <li><span class="item">Hamburger</span><span class="price">$6.00</span></li>
           <li><span class="item">Chicken Burger</span><span class="price">$6.00</span></li>
         </ul>
 
@@ -572,6 +567,73 @@
           <p>This place has our name on it because it belongs to all of us.</p>
           <footer>With love, Dad</footer>
         </blockquote>
+      </div>
+    </section>
+
+
+    <!-- ======================================================
+         COMMUNITY
+         A showcase of what Westside Leonardo's gives back.
+         Each thing is one <article class="community-card">.
+
+         TO ADD ONE: copy a whole <article>...</article> block,
+         paste it below the last one, and change the emoji, title
+         and text. To add a photo, put it in images/ and add this
+         line right under <article class="community-card">:
+             <img src="images/your-photo.jpg" alt="What's in the photo" loading="lazy">
+
+         The wording below is a DRAFT. Have the owner check every
+         line so it's accurate before it goes live.
+         ====================================================== -->
+    <section id="community" class="section community">
+      <h2 class="section-title">For My Community</h2>
+      <p class="section-intro">Burnt Church has supported us from day one. These are some of the ways Leonard and Claudette give back, made possible by every customer who walks through our door.</p>
+
+      <div class="community-grid">
+
+        <!-- FEATURED CARD: "featured" makes it stretch across the whole
+             grid (see .community-card.featured in style.css), and it
+             holds two photos side by side in .community-photos. -->
+        <article class="community-card featured">
+          <div class="community-photos">
+            <img src="images/food-drive-packing.jpg" alt="Boxes of Stove Top stuffing and bags of food stacked up in the kitchen, ready for the Christmas food drive" loading="lazy">
+            <img class="focus-bottom" src="images/food-drive-delivery.jpg" alt="Leonard smiling in front of a truck loaded with bags of potatoes for the food drive" loading="lazy">
+          </div>
+          <span class="community-icon" aria-hidden="true">🎄</span>
+          <h3>17 Years of Christmas Food Drives</h3>
+          <p>For 17 years, Leonard and Claudette have given every household in the community the trimmings for a Christmas turkey dinner. It's paid for entirely by Westside Leonardo's, and our volunteers deliver it house to house. One year, we packed 6,000 lbs of food!</p>
+          <p class="community-thanks">A huge thank you to every volunteer who has helped pack and deliver over the years.</p>
+        </article>
+
+        <article class="community-card">
+          <span class="community-icon" aria-hidden="true">⚾</span>
+          <h3>Youth Baseball</h3>
+          <p>We funded a local youth baseball team and donated their training equipment, including a $4,000 pitching machine, so kids from Burnt Church and nearby communities could get on the field.</p>
+        </article>
+
+        <article class="community-card">
+          <span class="community-icon" aria-hidden="true">🏟️</span>
+          <h3>A Recreation Centre for Our Youth</h3>
+          <p>Westside Leonardo's gave more than $10,000 to the late Bobby Sylliboy for his work toward a recreation centre for local youth: a place for skateboarding, hockey, boxing and martial arts. We also held "Ping the King" draws at the store to help raise money.</p>
+        </article>
+
+        <article class="community-card">
+          <!-- A photo directly inside the card (not in .community-photos)
+               stretches edge to edge across the top. "focus-top" keeps
+               people's faces in view when the photo is cropped. -->
+          <img class="focus-top" src="images/cody-mitchell-memorial-tournament.jpg" alt="A large group of friends and family gathered in the Westside games room for the Cody Mitchell memorial pool tournament" loading="lazy">
+          <span class="community-icon" aria-hidden="true">🕊️</span>
+          <h3>In Memory of Cody Mitchell</h3>
+          <p>Cody Mitchell trained with Leonard, and he passed away suddenly before his baby girl's first birthday. Westside Leonardo's held a memorial pool tournament on Cody's birthday, November 19, with every dollar going to his daughter. One year alone, it raised $800.</p>
+        </article>
+
+        <article class="community-card">
+          <img src="images/stoogz-committee.jpg" alt="Members of the Stoogz Committee with community kids holding skateboards" loading="lazy">
+          <span class="community-icon" aria-hidden="true">🛹</span>
+          <h3>The Stoogz Committee</h3>
+          <p>We're proud to help fund the Stoogz Committee. Led by Cody Duplisea and Maurice Savoie, it's working to build a skate park in memory of their friend Tyrelle Drew "Stoogz" Augustine. The credit for this one goes to them. We're just glad to help.</p>
+        </article>
+
       </div>
     </section>
 
